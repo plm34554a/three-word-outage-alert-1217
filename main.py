@@ -11,11 +11,13 @@ quietly producing an invalid entry.
 import os
 import sys
 
-# Exactly three words, then the reason in parentheses. The joke is the
-# gap between the confident incident vocabulary (a rollback is supposed
-# to be the safe way back) and the admission that there was never a
-# tested way back at all.
-ALERT = "Rollback Also Broke (nostalgia isn't redundancy)"
+# Exactly three words, then the reason in parentheses. Two jokes in one
+# breath: the restore -- the most rehearsed-sounding move in an incident
+# -- turns out to be improvised live, and the parenthesis admits why:
+# the backup everyone trusted was never actually tested, only believed
+# in. "Is" against "was" keeps it deadpan, like a status page that has
+# finally started telling the truth.
+ALERT = "Restore Is Improv (the backup was theoretical)"
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 140
